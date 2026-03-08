@@ -21,5 +21,4 @@ def calculator():
         return "Invalid Operator"
     
     return f"Result: {result}"
-
 print(calculator())
